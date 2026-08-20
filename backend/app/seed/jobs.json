@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Python 后端开发工程师",
+    "company": "示例科技",
+    "department": "研发中心",
+    "location": "杭州",
+    "description": "负责公司核心业务系统的后端开发与维护；参与系统架构设计与技术选型；编写高质量、可维护的代码；与前端、产品协作完成需求交付；参与代码评审与技术分享。",
+    "requirements": "本科及以上学历，计算机相关专业；3 年以上 Python 开发经验；熟悉 FastAPI/Django 等主流框架；熟悉 MySQL/Redis 等常用存储；熟悉 RESTful API 设计；有微服务或高并发系统经验者优先；良好的沟通与团队协作能力。"
+  },
+  {
+    "title": "前端开发工程师（Vue）",
+    "company": "示例科技",
+    "department": "研发中心",
+    "location": "杭州",
+    "description": "负责公司 Web 产品的前端开发；使用 Vue3 + TypeScript 构建用户界面；与后端协作定义接口；优化页面性能与用户体验；维护组件库与前端工程化体系。",
+    "requirements": "本科及以上学历；3 年以上前端开发经验；精通 Vue3、TypeScript、Vite；熟悉 Element Plus 等组件库；熟悉 Pinia、Vue Router；了解 Webpack/Vite 构建优化；有数据可视化经验者优先。"
+  },
+  {
+    "title": "数据分析师",
+    "company": "示例数据",
+    "department": "数据部",
+    "location": "上海",
+    "description": "负责业务数据分析与洞察输出；搭建数据指标体系与看板；通过分析发现业务问题并提出优化建议；支持产品与运营的专项分析需求；输出高质量分析报告。",
+    "requirements": "本科及以上学历，统计学、数学、计算机相关专业；熟练使用 SQL 与 Python（pandas/numpy）；熟悉常用统计分析方法；有 BI 工具（Tableau/FineBI）使用经验；具备良好的业务理解与沟通能力。"
+  },
+  {
+    "title": "算法工程师（NLP）",
+    "company": "示例智能",
+    "department": "AI 实验室",
+    "location": "北京",
+    "description": "负责 NLP 相关算法研发与落地；构建文本理解、信息抽取、语义匹配等模型；跟踪大模型技术进展并应用到业务；与工程团队协作完成模型上线与迭代。",
+    "requirements": "硕士及以上学历，计算机、人工智能相关专业；扎实的机器学习与 NLP 基础；熟悉 PyTorch/TensorFlow；有 LLM 微调、RAG 项目经验者优先；良好的论文阅读与工程实现能力。"
+  },
+  {
+    "title": "产品经理",
+    "company": "示例互联",
+    "department": "产品部",
+    "location": "深圳",
+    "description": "负责 B 端 SaaS 产品规划与设计；深入理解客户需求，输出 PRD 与原型；协调设计、研发、测试推进产品落地；跟踪产品数据并持续迭代；参与行业调研与竞品分析。",
+    "requirements": "本科及以上学历；3 年以上产品经理经验，有 B 端 SaaS 经验优先；具备良好的需求分析与文档能力；熟练使用 Axure/Figma 等工具；数据敏感，逻辑清晰；优秀的跨团队沟通能力。"
+  },
+  {
+    "title": "测试开发工程师",
+    "company": "示例科技",
+    "department": "质量保障部",
+    "location": "杭州",
+    "description": "负责业务系统的测试与质量保障；设计并实现自动化测试框架与用例；参与需求评审，把控质量风险；建设 CI/CD 流水线中的质量门禁；推动研发流程改进。",
+    "requirements": "本科及以上学历；2 年以上测试开发经验；熟悉 Python 或 Java 编程；熟悉 pytest/Selenium/Playwright 等测试工具；了解接口测试与性能测试方法；有持续集成实践经验者优先。"
+  },
+  {
+    "title": "DevOps 运维工程师",
+    "company": "示例云",
+    "department": "基础架构部",
+    "location": "上海",
+    "description": "负责生产环境与云资源的管理维护；搭建与优化 CI/CD 流水线；建设监控告警体系；容器化与 Kubernetes 集群运维；参与应急响应与故障复盘。",
+    "requirements": "本科及以上学历；3 年以上运维经验；精通 Linux 系统管理；熟悉 Docker 与 Kubernetes；熟悉至少一种脚本语言（Python/Shell）；熟悉常见监控方案（Prometheus/Grafana）；有阿里云/AWS 运维经验优先。"
+  },
+  {
+    "title": "UI/UX 设计师",
+    "company": "示例设计",
+    "department": "设计部",
+    "location": "深圳",
+    "description": "负责产品界面视觉设计与体验优化；建立并维护设计规范与组件库；与产品、前端协作推动设计落地；参与用户研究，通过数据验证设计方案。",
+    "requirements": "本科及以上学历，设计相关专业；3 年以上 UI/UX 设计经验；精通 Figma/Sketch 等设计工具；具备完整的视觉规范与设计系统建设经验；有 B 端产品设计经验优先；请附作品集。"
+  },
+  {
+    "title": "新媒体运营专员",
+    "company": "示例传媒",
+    "department": "运营部",
+    "location": "广州",
+    "description": "负责公司新媒体账号的内容策划与运营；撰写图文、短视频脚本等各类内容；策划线上活动提升粉丝活跃度；分析运营数据并持续优化内容策略。",
+    "requirements": "本科及以上学历；2 年以上新媒体运营经验；具备优秀的文案写作能力；熟悉微信公众号、抖音、小红书等平台玩法；数据敏感，有成功案例者优先。"
+  },
+  {
+    "title": "Java 后端开发工程师",
+    "company": "示例金服",
+    "department": "技术部",
+    "location": "北京",
+    "description": "负责金融业务系统的后端研发；参与高并发交易系统的设计与优化；保障系统稳定性与数据一致性；参与技术难题攻关与代码评审。",
+    "requirements": "本科及以上学历；3 年以上 Java 开发经验；精通 Spring Boot、Spring Cloud；熟悉 MySQL、Redis、消息队列；了解分布式事务与高可用架构；有金融行业经验者优先。"
+  }
+]

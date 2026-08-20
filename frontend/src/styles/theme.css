@@ -1,0 +1,34 @@
+/* Element Plus theme overrides — brand: indigo-violet gradient system.
+   Color levels are derived from primary #4F46E5 by mixing with white/black
+   (Element Plus expects light-3/5/7/8/9 and dark-2 variants). */
+
+:root {
+  /* Brand palette */
+  --brand-primary: #4f46e5;
+  --brand-secondary: #7c3aed;
+  --brand-gradient: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);
+  --brand-bg: #f4f5fb;
+
+  /* Element Plus primary color scale */
+  --el-color-primary: #4f46e5;
+  --el-color-primary-light-3: #847eea;
+  --el-color-primary-light-5: #a7a2f2;
+  --el-color-primary-light-7: #cac7f7;
+  --el-color-primary-light-8: #dcdafa;
+  --el-color-primary-light-9: #edecfd;
+  --el-color-primary-dark-2: #3f38b7;
+
+  /* Shape & elevation */
+  --el-border-radius-base: 8px;
+  --el-border-radius-small: 6px;
+  --el-border-radius-round: 999px;
+  --app-card-radius: 14px;
+  --app-shadow-1: 0 1px 3px rgba(15, 23, 42, 0.04), 0 1px 2px rgba(15, 23, 42, 0.03);
+  --app-shadow-2: 0 6px 18px -4px rgba(79, 70, 229, 0.12),
+    0 4px 8px -2px rgba(15, 23, 42, 0.05);
+  --app-shadow-3: 0 16px 36px -10px rgba(79, 70, 229, 0.22);
+
+  /* Typography */
+  --app-font: "Inter Variable", "PingFang SC", "HarmonyOS Sans SC",
+    "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+}

@@ -1,0 +1,85 @@
+/* Global base styles shared by all views. */
+
+html,
+body {
+  font-family: var(--app-font);
+  background: var(--brand-bg);
+  -webkit-font-smoothing: antialiased;
+  color: #1e293b;
+}
+
+/* Refined scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* App-level card treatment */
+.app-card.el-card {
+  border: none;
+  border-radius: var(--app-card-radius);
+  box-shadow: var(--app-shadow-1);
+  transition: box-shadow 0.25s ease;
+}
+.app-card.el-card:hover {
+  box-shadow: var(--app-shadow-2);
+}
+.app-card .el-card__header {
+  border-bottom: 1px solid #eef0f7;
+  padding: 16px 20px;
+}
+
+/* Section titles inside cards */
+.card-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1e293b;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card-title::before {
+  content: "";
+  width: 4px;
+  height: 14px;
+  border-radius: 2px;
+  background: var(--brand-gradient);
+}
+
+/* Page fade transition */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.fade-enter-from {
+  opacity: 0;
+  transform: translateY(6px);
+}
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* Soften default table look */
+.el-table {
+  --el-table-border-color: #eef0f7;
+  --el-table-header-bg-color: #f8f9fd;
+}
+.el-table th.el-table__cell {
+  font-weight: 600;
+  color: #475569;
+}
+
+/* Refined dialogs */
+.el-dialog {
+  border-radius: var(--app-card-radius);
+}
